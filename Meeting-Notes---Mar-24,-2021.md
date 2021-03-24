@@ -34,13 +34,12 @@ Genevieve, Ana, Dorothea, Oliver, Slava, Danny, Tom, Julian
     * Possible implementation: [XSLT](https://www.w3.org/TR/xslt/)
 * Git integration (DV pulls repository based on a link)
     * GUI text field to import git repo - create an issue?
+    * [K8S + Dataverse](https://github.com/EOSC-synergy/dataverse-kubernetes/tree/5.3)
 * Codemeta
-    * Agree on metadata block (define fields)
-          - agree on the fields
-          - codemeta PR potentially as part of Hermes
-    * Licenses (create selection) 
-          - licenses for software (5-7 licenses to choose from)
-          - use existing resources ([SPDX](https://github.com/spdx/license-list-data)) for licenses 
-          - agree on the goal
+    * Agree on metadata block (define fields) - need to agree/discuss
+    * codemeta PR potentially as part of Hermes
+* Licenses (create selection) - need to discuss
+    * Option 1: licenses for software (5-7 licenses to choose from)
+    * Option 2: use existing resources ([SPDX](https://github.com/spdx/license-list-data)) for licenses 
 * Reproducible vs reusable vs transparent data, [talk](https://www.youtube.com/watch?v=bnbCIcfkyVw)
   
