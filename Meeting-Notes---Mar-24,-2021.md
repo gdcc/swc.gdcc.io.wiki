@@ -16,3 +16,29 @@
 * [DDI SDTL - Structured Data Transformation Language](https://ddialliance.org/products/sdtl/1.0)
 * [RDA FAIR for Research Software WG](https://www.rd-alliance.org/groups/fair-research-software-fair4rs-wg)
 * [RDA/FORCE11 Software Source Code Identification WG](https://www.rd-alliance.org/groups/rdaforce11-software-source-code-identification-wg)
+
+## Attendees
+
+Genevieve, Ana, Dorothea, Oliver, Slava, Danny, Tom, Julian
+
+## Minutes
+
+* Core SWC team (attendees)
+* Regular meeting - once every two weeks. Create a new poll.
+* Oliver ([slides](https://github.com/gdcc/swc.wgs.gdcc.io/wiki/))
+    * Goal: Automated software depositing
+    * Integration with Invenio and Dataverse
+    * CI/CD to push releases to Dataverse
+    * Will use likely Python (potentially pyDataverse)
+    * Possible implementation: [XSLT](https://www.w3.org/TR/xslt/)
+* Git integration (DV pulls repository based on a link)
+    * GUI text field to import git repo - create an issue?
+* Codemeta
+    * Agree on metadata block (define fields)
+          - agree on the fields
+          - codemeta PR potentially as part of Hermes
+    * Licenses (create selection) 
+          - licenses for software (5-7 licenses to choose from)
+          - use existing resources ([SPDX](https://github.com/spdx/license-list-data)) for licenses 
+          - agree on the goal
+
