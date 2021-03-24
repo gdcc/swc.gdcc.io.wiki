@@ -42,4 +42,5 @@ Genevieve, Ana, Dorothea, Oliver, Slava, Danny, Tom, Julian
           - licenses for software (5-7 licenses to choose from)
           - use existing resources ([SPDX](https://github.com/spdx/license-list-data)) for licenses 
           - agree on the goal
-
+* Reproducible vs reusable vs transparent data, [talk](https://www.youtube.com/watch?v=bnbCIcfkyVw)
+  
