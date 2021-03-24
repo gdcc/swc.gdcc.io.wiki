@@ -16,6 +16,7 @@
 * [DDI SDTL - Structured Data Transformation Language](https://ddialliance.org/products/sdtl/1.0)
 * [RDA FAIR for Research Software WG](https://www.rd-alliance.org/groups/fair-research-software-fair4rs-wg)
 * [RDA/FORCE11 Software Source Code Identification WG](https://www.rd-alliance.org/groups/rdaforce11-software-source-code-identification-wg)
+* [Software Metadata Extraction Framework: A command line interface for automatically extracting relevant information from readme files.](https://github.com/KnowledgeCaptureAndDiscovery/somef)
 
 ## Attendees
 
