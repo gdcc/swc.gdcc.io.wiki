@@ -34,7 +34,7 @@ Genevieve, Ana, Dorothea, Oliver, Slava, Danny, Tom, Julian
     * Possible implementation: [XSLT](https://www.w3.org/TR/xslt/)
 * Git integration (DV pulls repository based on a link)
     * GUI text field to import git repo - create an issue?
-    * [K8S + Dataverse](https://github.com/EOSC-synergy/dataverse-kubernetes/tree/5.3)
+    * [K8S + Dataverse](https://k8s-docs.gdcc.io), [EOSC Synergy v5.3 branch](https://github.com/EOSC-synergy/dataverse-kubernetes/tree/5.3)
 * Codemeta
     * Agree on metadata block (define fields) - need to agree/discuss
     * codemeta PR potentially as part of Hermes
